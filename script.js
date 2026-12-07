@@ -7,26 +7,32 @@ document.addEventListener('DOMContentLoaded', () => {
   const backToTopBtn = document.getElementById('backToTopBtn');
 
   window.addEventListener('scroll', () => {
-    if (window.scrollY > 40) {
-      mainHeader.classList.add('shadow-md');
-    } else {
-      mainHeader.classList.remove('shadow-md');
+    if (mainHeader) {
+      if (window.scrollY > 40) {
+        mainHeader.classList.add('shadow-md');
+      } else {
+        mainHeader.classList.remove('shadow-md');
+      }
     }
 
     // Back to top visibility
-    if (window.scrollY > 400) {
-      backToTopBtn.classList.remove('opacity-0', 'translate-y-6', 'pointer-events-none');
-      backToTopBtn.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
-    } else {
-      backToTopBtn.classList.add('opacity-0', 'translate-y-6', 'pointer-events-none');
-      backToTopBtn.classList.remove('opacity-100', 'translate-y-0', 'pointer-events-auto');
+    if (backToTopBtn) {
+      if (window.scrollY > 400) {
+        backToTopBtn.classList.remove('opacity-0', 'translate-y-6', 'pointer-events-none');
+        backToTopBtn.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
+      } else {
+        backToTopBtn.classList.add('opacity-0', 'translate-y-6', 'pointer-events-none');
+        backToTopBtn.classList.remove('opacity-100', 'translate-y-0', 'pointer-events-auto');
+      }
     }
   });
 
   // Back to top click
-  backToTopBtn.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
+  if (backToTopBtn) {
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
 
   // 2. Mobile Menu Toggle
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
@@ -53,12 +59,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const searchInput = document.getElementById('searchInput');
 
   function openSearch() {
+    if (!searchModal) return;
     searchModal.classList.remove('hidden');
     searchModal.classList.add('flex');
     setTimeout(() => searchInput && searchInput.focus(), 100);
   }
 
   function closeSearch() {
+    if (!searchModal) return;
     searchModal.classList.add('hidden');
     searchModal.classList.remove('flex');
   }
@@ -86,6 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const videoIframe = document.getElementById('videoIframe');
 
   window.openVideoModal = function() {
+    if (!videoModal || !videoIframe) return;
     // Siemens industrial showcase video
     videoIframe.src = "https://www.youtube-nocookie.com/embed/fWf5n_m414c?autoplay=1";
     videoModal.classList.remove('hidden');
@@ -93,6 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   function closeVideo() {
+    if (!videoModal || !videoIframe) return;
     videoModal.classList.add('hidden');
     videoModal.classList.remove('flex');
     videoIframe.src = "";
@@ -109,11 +119,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const expertModal = document.getElementById('expertModal');
 
   window.openExpertModal = function() {
+    if (!expertModal) return;
     expertModal.classList.remove('hidden');
     expertModal.classList.add('flex');
   };
 
   window.closeExpertModal = function() {
+    if (!expertModal) return;
     expertModal.classList.add('hidden');
     expertModal.classList.remove('flex');
   };

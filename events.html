@@ -1,15 +1,17 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Siemens Tech Forum & Events 2024-2025 | NXG Hightech</title>
+  <title>Siemens Tech Forum &amp; Events 2024-2025 | NXG Hightech</title>
   <meta name="description" content="Join Siemens PLM-NX Tech Forum India and technical masterclasses organized by NXG Hightech. Explore CAD/CAM automation, Teamcenter PLM, and Simcenter CFD. Register online now.">
 
   <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
 
   <!-- Font Awesome 6 -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -44,214 +46,14 @@
     }
   </style>
 </head>
+
 <body class="bg-white text-slate-800 font-sans antialiased selection:bg-[#0084d6] selection:text-white">
 
-  <!-- ================= 1. TOP NAVBAR ================= -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 transition-all duration-200 shadow-sm" id="mainHeader">
-    <div class="max-w-[1360px] mx-auto px-4 sm:px-6">
-      <div class="flex items-center justify-between h-16 sm:h-[76px]">
-        
-        <!-- Official Logo: NXG HIGHTECH (Mobile Responsive) -->
-        <a href="index.html" class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
-          <img src="assets/site_logo.png" alt="NXG HIGHTECH Logo" class="h-8 sm:h-11 w-auto object-contain">
-          <div class="flex flex-col">
-            <span class="text-sm sm:text-xl font-black tracking-tight text-[#091124] leading-none">NXG HIGHTECH</span>
-            <span class="text-[8px] sm:text-[9px] font-bold tracking-wider sm:tracking-widest text-[#0084d6] uppercase mt-0.5">SIEMENS SOLUTION PARTNER</span>
-          </div>
-        </a>
+  <div id="site-header" data-active="events"></div>
+  <script src="components/layout.js"></script>
+  <script>NxgLayout.renderHeader();</script>
 
-        <!-- Desktop Navigation -->
-        <nav class="hidden lg:flex items-center gap-6 xl:gap-8">
-          <a href="index.html" class="text-slate-700 hover:text-[#0084d6] transition-colors text-sm font-semibold">Home</a>
-          <a href="about.html" class="text-slate-700 hover:text-[#0084d6] transition-colors text-sm font-semibold">About</a>
-
-          <!-- Solutions Dropdown -->
-          <div class="relative dropdown group py-2">
-            <button class="flex items-center gap-1 text-slate-700 hover:text-[#0084d6] transition-colors text-sm font-semibold">
-              <span>Solutions</span>
-              <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:text-[#0084d6] transition-transform group-hover:rotate-180"></i>
-            </button>
-            <div class="dropdown-menu absolute top-full left-0 hidden w-64 bg-white border border-slate-200 rounded-xl shadow-xl py-2 z-50">
-              <a href="nx-ug.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">
-                <i class="fa-solid fa-cube text-[#0084d6] w-4"></i>
-                <div>
-                  <div class="font-bold">Siemens NX (CAD / CAM)</div>
-                  <div class="text-[10px] text-slate-500">Product Design & 5-Axis CAM</div>
-                </div>
-              </a>
-              <a href="teamcenter.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">
-                <i class="fa-solid fa-sitemap text-[#00a3a6] w-4"></i>
-                <div>
-                  <div class="font-bold">Teamcenter PLM</div>
-                  <div class="text-[10px] text-slate-500">Lifecycle & BOM Collaboration</div>
-                </div>
-              </a>
-              <a href="solid-edge.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">
-                <i class="fa-solid fa-shapes text-blue-500 w-4"></i>
-                <div>
-                  <div class="font-bold">Solid Edge</div>
-                  <div class="text-[10px] text-slate-500">Synchronous 3D Design</div>
-                </div>
-              </a>
-              <a href="star-ccm.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">
-                <i class="fa-solid fa-wind text-cyan-600 w-4"></i>
-                <div>
-                  <div class="font-bold">Simcenter STAR-CCM+</div>
-                  <div class="text-[10px] text-slate-500">CFD & Multiphysics Simulation</div>
-                </div>
-              </a>
-              <a href="flotherm-xt.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">
-                <i class="fa-solid fa-fire-flame-curved text-amber-500 w-4"></i>
-                <div>
-                  <div class="font-bold">Simcenter FloTHERM XT</div>
-                  <div class="text-[10px] text-slate-500">Electronics Cooling Analysis</div>
-                </div>
-              </a>
-              <a href="services.html" class="flex items-center gap-2.5 px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">
-                <i class="fa-solid fa-gears text-purple-600 w-4"></i>
-                <div>
-                  <div class="font-bold">Tecnomatix</div>
-                  <div class="text-[10px] text-slate-500">Digital Factory & Robotics</div>
-                </div>
-              </a>
-            </div>
-          </div>
-
-          <!-- Industries Dropdown -->
-          <div class="relative dropdown group py-2">
-            <button class="flex items-center gap-1 text-slate-700 hover:text-[#0084d6] transition-colors text-sm font-semibold">
-              <span>Industries</span>
-              <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:text-[#0084d6] transition-transform group-hover:rotate-180"></i>
-            </button>
-            <div class="dropdown-menu absolute top-full left-0 hidden w-56 bg-white border border-slate-200 rounded-xl shadow-xl py-2 z-50">
-              <a href="index.html#industries" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Automotive & EV</a>
-              <a href="index.html#industries" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Aerospace & Defense</a>
-              <a href="index.html#industries" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Industrial Machinery</a>
-              <a href="index.html#industries" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Consumer Products</a>
-              <a href="index.html#industries" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Energy & Utilities</a>
-              <a href="index.html#industries" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Medical Devices</a>
-            </div>
-          </div>
-
-          <!-- Services Dropdown -->
-          <div class="relative dropdown group py-2">
-            <button class="flex items-center gap-1 text-slate-700 hover:text-[#0084d6] transition-colors text-sm font-semibold">
-              <span>Services</span>
-              <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:text-[#0084d6] transition-transform group-hover:rotate-180"></i>
-            </button>
-            <div class="dropdown-menu absolute top-full left-0 hidden w-60 bg-white border border-slate-200 rounded-xl shadow-xl py-2 z-50">
-              <a href="services.html" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Software Sales & Support</a>
-              <a href="teamcenter.html" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Teamcenter Implementation</a>
-              <a href="services.html" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Legacy CAD Data Migration</a>
-              <a href="services.html" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Design & Simulation Consultancy</a>
-              <a href="nx-ug.html#cam" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">CAM & Post-Processor Service</a>
-            </div>
-          </div>
-
-          <!-- Resources Dropdown (Active) -->
-          <div class="relative dropdown group py-2">
-            <button class="flex items-center gap-1 text-[#0084d6] font-bold border-b-2 border-[#0084d6] pb-1 text-sm">
-              <span>Resources</span>
-              <i class="fa-solid fa-chevron-down text-[10px] text-[#0084d6] transition-transform group-hover:rotate-180"></i>
-            </button>
-            <div class="dropdown-menu absolute top-full left-0 hidden w-52 bg-white border border-slate-200 rounded-xl shadow-xl py-2 z-50">
-              <a href="events.html" class="block px-4 py-2 text-xs text-[#0084d6] font-bold bg-slate-50">Events & Tech Forum</a>
-              <a href="event-registration.html" class="block px-4 py-2 text-xs text-slate-700 hover:bg-slate-50 hover:text-[#0084d6]">Event Registration</a>
-            </div>
-          </div>
-
-          <a href="contact-us.html" class="text-slate-700 hover:text-[#0084d6] transition-colors text-sm font-semibold">Contact</a>
-        </nav>
-
-        <!-- Right Side: Search & CTA Button -->
-        <div class="flex items-center gap-2 sm:gap-3.5">
-          <a href="index.html#solutions" class="p-1.5 text-slate-500 hover:text-[#0084d6] transition text-sm sm:text-base flex-shrink-0" title="Search Solutions">
-            <i class="fa-solid fa-magnifying-glass"></i>
-          </a>
-          
-          <!-- Desktop CTA -->
-          <button onclick="openExpertModal()" class="hidden sm:inline-flex items-center gap-2 bg-[#0084d6] hover:bg-[#0074be] active:scale-95 text-white text-xs sm:text-sm font-bold px-5 sm:px-6 py-2.5 rounded-full shadow-md shadow-blue-500/20 transition whitespace-nowrap">
-            <span>Talk to an Expert</span>
-            <i class="fa-solid fa-arrow-right text-[11px]"></i>
-          </button>
-
-          <!-- Mobile Compact Oval Button -->
-          <button onclick="openExpertModal()" class="sm:hidden flex flex-col items-center justify-center bg-[#0084d6] hover:bg-[#0074be] active:scale-95 text-white text-[10px] font-bold w-[74px] h-[50px] rounded-full shadow-md shadow-blue-500/25 leading-tight flex-shrink-0">
-            <span>Talk to</span>
-            <span class="inline-flex items-center gap-1">an <i class="fa-solid fa-arrow-right text-[8px]"></i></span>
-            <span>Expert</span>
-          </button>
-
-          <!-- Mobile Hamburger -->
-          <button id="mobileMenuBtn" aria-label="Toggle Menu" class="lg:hidden p-1.5 text-slate-800 hover:text-[#0084d6] transition text-xl flex-shrink-0 ml-1">
-            <i class="fa-solid fa-bars"></i>
-          </button>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <div id="mobileMenu" class="hidden lg:hidden bg-white/98 backdrop-blur-xl border-b border-slate-200 px-5 py-4 shadow-2xl transition-all duration-300">
-      <div class="flex flex-col gap-1 text-xs sm:text-sm font-semibold divide-y divide-slate-100">
-        <div class="py-1.5 flex flex-col gap-1">
-          <a href="index.html" class="mobile-nav-link flex items-center justify-between text-slate-700 hover:text-[#0084d6] px-3 py-2 rounded-lg hover:bg-slate-50 transition">
-            <span class="flex items-center gap-2.5"><i class="fa-solid fa-house w-4"></i> Home</span>
-            <i class="fa-solid fa-chevron-right text-[10px] text-slate-300"></i>
-          </a>
-          <a href="about.html" class="mobile-nav-link flex items-center justify-between text-slate-700 hover:text-[#0084d6] px-3 py-2 rounded-lg hover:bg-slate-50 transition">
-            <span class="flex items-center gap-2.5"><i class="fa-solid fa-building w-4"></i> About NXG</span>
-            <i class="fa-solid fa-chevron-right text-[10px] text-slate-300"></i>
-          </a>
-        </div>
-
-        <div class="py-2">
-          <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider px-3 mb-1">Siemens Solutions</div>
-          <div class="grid grid-cols-1 gap-1">
-            <a href="nx-ug.html" class="mobile-nav-link flex items-center justify-between text-slate-700 hover:text-[#0084d6] px-3 py-1.5 rounded-lg hover:bg-slate-50 transition">
-              <span class="flex items-center gap-2.5"><i class="fa-solid fa-cube text-[#0084d6] w-4"></i> Siemens NX (CAD / CAM)</span>
-            </a>
-            <a href="teamcenter.html" class="mobile-nav-link flex items-center justify-between text-slate-700 hover:text-[#0084d6] px-3 py-1.5 rounded-lg hover:bg-slate-50 transition">
-              <span class="flex items-center gap-2.5"><i class="fa-solid fa-sitemap text-[#00a3a6] w-4"></i> Teamcenter PLM</span>
-            </a>
-            <a href="solid-edge.html" class="mobile-nav-link flex items-center justify-between text-slate-700 hover:text-[#0084d6] px-3 py-1.5 rounded-lg hover:bg-slate-50 transition">
-              <span class="flex items-center gap-2.5"><i class="fa-solid fa-shapes text-blue-500 w-4"></i> Solid Edge</span>
-            </a>
-            <a href="star-ccm.html" class="mobile-nav-link flex items-center justify-between text-slate-700 hover:text-[#0084d6] px-3 py-1.5 rounded-lg hover:bg-slate-50 transition">
-              <span class="flex items-center gap-2.5"><i class="fa-solid fa-wind text-cyan-600 w-4"></i> Simcenter STAR-CCM+</span>
-            </a>
-            <a href="flotherm-xt.html" class="mobile-nav-link flex items-center justify-between text-slate-700 hover:text-[#0084d6] px-3 py-1.5 rounded-lg hover:bg-slate-50 transition">
-              <span class="flex items-center gap-2.5"><i class="fa-solid fa-fire-flame-curved text-amber-500 w-4"></i> Simcenter FloTHERM XT</span>
-            </a>
-            <a href="services.html" class="mobile-nav-link flex items-center justify-between text-slate-700 hover:text-[#0084d6] px-3 py-1.5 rounded-lg hover:bg-slate-50 transition">
-              <span class="flex items-center gap-2.5"><i class="fa-solid fa-gears text-purple-600 w-4"></i> Tecnomatix & Services</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="py-2 flex flex-col gap-1">
-          <a href="events.html" class="mobile-nav-link flex items-center justify-between text-[#0084d6] bg-blue-50/70 px-3 py-2 rounded-lg font-bold">
-            <span class="flex items-center gap-2.5"><i class="fa-solid fa-calendar-days text-[#0084d6] w-4"></i> Events & Tech Forum</span>
-            <span class="text-[9px] bg-cyan-100 text-[#0084d6] font-bold px-2 py-0.5 rounded-full">Upcoming</span>
-          </a>
-          <a href="contact-us.html" class="mobile-nav-link flex items-center justify-between text-slate-700 hover:text-[#0084d6] px-3 py-2 rounded-lg hover:bg-slate-50 transition">
-            <span class="flex items-center gap-2.5"><i class="fa-solid fa-envelope text-slate-400 w-4"></i> Contact Us</span>
-            <i class="fa-solid fa-chevron-right text-[10px] text-slate-300"></i>
-          </a>
-        </div>
-
-        <div class="pt-3">
-          <button onclick="openExpertModal(); mobileMenu.classList.add('hidden')" class="w-full bg-[#0084d6] hover:bg-[#0074be] text-white py-3 rounded-full font-bold text-xs flex items-center justify-center gap-2 shadow-lg shadow-blue-500/25 active:scale-95">
-            <i class="fa-solid fa-comments"></i>
-            <span>Talk to an Expert</span>
-          </button>
-        </div>
-      </div>
-    </div>
-  </header>
-
-
-  <!-- ================= 2. HERO SECTION ================= -->
+<!-- ================= 2. HERO SECTION ================= -->
   <section class="relative bg-[#060f22] text-white pt-12 sm:pt-20 pb-14 sm:pb-20 overflow-hidden">
     <div class="absolute inset-0 bg-hero-pattern opacity-30 pointer-events-none"></div>
     <div class="absolute -top-32 -left-32 w-80 h-80 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
@@ -393,7 +195,7 @@
             <div class="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
               <span class="text-[11px] text-slate-500"><i class="fa-solid fa-clock text-slate-400 mr-1"></i> 2 Hours | Hands-On</span>
               <a href="#register" class="text-xs font-bold text-[#0084d6] hover:text-[#006cb0] flex items-center gap-1">
-                <span>Register →</span>
+                <span>Register â†’</span>
               </a>
             </div>
           </div>
@@ -406,13 +208,13 @@
               </div>
               <h4 class="text-base font-bold text-slate-900">FloTHERM XT: Electronics &amp; AI Hardware Thermal Cooling</h4>
               <p class="text-xs text-slate-600 leading-relaxed">
-                Addressing high-density thermal dissipation challenges in EV powertrain ECUs and AI server chassis using FloTHERM XT SmartCell™ automated Cartesian meshing.
+                Addressing high-density thermal dissipation challenges in EV powertrain ECUs and AI server chassis using FloTHERM XT SmartCellâ„¢ automated Cartesian meshing.
               </p>
             </div>
             <div class="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
               <span class="text-[11px] text-slate-500"><i class="fa-solid fa-clock text-slate-400 mr-1"></i> 90 Mins | Online</span>
               <a href="#register" class="text-xs font-bold text-[#0084d6] hover:text-[#006cb0] flex items-center gap-1">
-                <span>Register →</span>
+                <span>Register â†’</span>
               </a>
             </div>
           </div>
@@ -431,7 +233,7 @@
             <div class="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
               <span class="text-[11px] text-slate-500"><i class="fa-solid fa-clock text-slate-400 mr-1"></i> 3 Hours | Lab Demo</span>
               <a href="#register" class="text-xs font-bold text-[#0084d6] hover:text-[#006cb0] flex items-center gap-1">
-                <span>Register →</span>
+                <span>Register â†’</span>
               </a>
             </div>
           </div>
@@ -450,7 +252,7 @@
             <div class="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
               <span class="text-[11px] text-slate-500"><i class="fa-solid fa-clock text-slate-400 mr-1"></i> 90 Mins | Hybrid</span>
               <a href="#register" class="text-xs font-bold text-[#0084d6] hover:text-[#006cb0] flex items-center gap-1">
-                <span>Register →</span>
+                <span>Register â†’</span>
               </a>
             </div>
           </div>
@@ -637,7 +439,7 @@
           <div class="pt-2">
             <button type="submit" class="w-full bg-[#0084d6] hover:bg-[#0074be] active:scale-95 text-white font-bold py-3.5 rounded-xl shadow-lg shadow-blue-500/25 transition text-xs sm:text-sm flex items-center justify-center gap-2">
               <i class="fa-solid fa-id-badge"></i>
-              <span>Confirm Delegate Registration →</span>
+              <span>Confirm Delegate Registration &rarr;</span>
             </button>
           </div>
           
@@ -674,217 +476,9 @@
   </section>
 
 
-  <!-- ================= 12. ENTERPRISE FOOTER ================= -->
-    <!-- ================= 12. ENTERPRISE FOOTER ================= -->
-  <footer class="bg-[#030712] text-slate-400 pt-14 pb-8 border-t border-slate-800">
-    <div class="max-w-[1360px] mx-auto px-4 sm:px-6">
-      
-      <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-12 gap-6 sm:gap-8 pb-12 border-b border-slate-800">
-        
-        <!-- Col 1: NXG Brand Info (Full width on mobile, 4 cols on desktop) -->
-        <div class="col-span-2 lg:col-span-4 space-y-4">
-          <a href="index.html" class="flex items-center gap-2.5">
-            <img src="assets/site_logo.png" alt="NXG HIGHTECH" class="h-9 w-auto object-contain">
-            <div class="flex flex-col">
-              <span class="text-base sm:text-lg font-black tracking-wide text-white leading-none">NXG HIGHTECH</span>
-              <span class="text-[9px] font-bold tracking-widest text-[#0084d6] uppercase mt-0.5">SIEMENS SOLUTION PARTNER</span>
-            </div>
-          </a>
-          <p class="text-xs text-slate-400 leading-relaxed max-w-sm">
-            NXG Hightech is an authorised channel partner for Siemens Digital Industries Software, delivering engineering and manufacturing solutions to help businesses design better, manufacture smarter and innovate faster.
-          </p>
-          
-          <!-- Social Media Icons -->
-          <div class="flex items-center gap-2.5 pt-1">
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="w-7 h-7 rounded-lg bg-[#0077b5] text-white flex items-center justify-center text-xs hover:opacity-90 transition shadow-sm" aria-label="LinkedIn">
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-            <a href="https://youtube.com/@nxghightech" target="_blank" rel="noreferrer" class="w-7 h-7 rounded-lg bg-[#ff0000] text-white flex items-center justify-center text-xs hover:opacity-90 transition shadow-sm" aria-label="YouTube">
-              <i class="fa-brands fa-youtube"></i>
-            </a>
-            <a href="https://facebook.com" target="_blank" rel="noreferrer" class="w-7 h-7 rounded-lg bg-[#1877f2] text-white flex items-center justify-center text-xs hover:opacity-90 transition shadow-sm" aria-label="Facebook">
-              <i class="fa-brands fa-facebook-f"></i>
-            </a>
-            <a href="https://instagram.com" target="_blank" rel="noreferrer" class="w-7 h-7 rounded-lg bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 text-white flex items-center justify-center text-xs hover:opacity-90 transition shadow-sm" aria-label="Instagram">
-              <i class="fa-brands fa-instagram"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Col 2: Quick Links -->
-        <div class="col-span-1 lg:col-span-2">
-          <h4 class="text-xs sm:text-sm font-bold text-white mb-4">Quick Links</h4>
-          <ul class="space-y-2 text-xs">
-            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
-            <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
-            <li><a href="index.html#solutions" class="hover:text-white transition">Solutions</a></li>
-            <li><a href="index.html#industries" class="hover:text-white transition">Industries</a></li>
-            <li><a href="services.html" class="hover:text-white transition">Services</a></li>
-            <li><a href="events.html" class="hover:text-white transition">Events &amp; Forum</a></li>
-            <li><a href="index.html#blog" class="hover:text-white transition">Blog</a></li>
-            <li><a href="contact-us.html" class="hover:text-white transition">Contact</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: Our Solutions -->
-        <div class="col-span-1 lg:col-span-2">
-          <h4 class="text-xs sm:text-sm font-bold text-white mb-4">Our Solutions</h4>
-          <ul class="space-y-2 text-xs">
-            <li><a href="nx-ug.html" class="hover:text-white transition">NX CAD</a></li>
-            <li><a href="nx-ug.html#cam" class="hover:text-white transition">NX CAM</a></li>
-            <li><a href="teamcenter.html" class="hover:text-white transition">Teamcenter</a></li>
-            <li><a href="solid-edge.html" class="hover:text-white transition">Solid Edge</a></li>
-            <li><a href="star-ccm.html" class="hover:text-white transition">Simcenter</a></li>
-            <li><a href="star-ccm.html" class="hover:text-white transition">Star-CCM+</a></li>
-            <li><a href="flotherm-xt.html" class="hover:text-white transition">FloTHERM XT</a></li>
-            <li><a href="services.html" class="hover:text-white transition">Tecnomatix</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 4: Our Services -->
-        <div class="col-span-1 lg:col-span-2">
-          <h4 class="text-xs sm:text-sm font-bold text-white mb-4">Our Services</h4>
-          <ul class="space-y-2 text-xs">
-            <li><a href="services.html" class="hover:text-white transition">Software Sales &amp; Support</a></li>
-            <li><a href="teamcenter.html" class="hover:text-white transition">Implementation</a></li>
-            <li><a href="services.html" class="hover:text-white transition">Data Migration</a></li>
-            <li><a href="services.html" class="hover:text-white transition">Engineering Consulting</a></li>
-            <li><a href="services.html" class="hover:text-white transition">Training &amp; Support</a></li>
-            <li><a href="services.html" class="hover:text-white transition">Customization</a></li>
-            <li><a href="contact-us.html" class="hover:text-white transition">Technical Support</a></li>
-            <li><a href="contact-us.html" class="hover:text-white transition">AMC</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 5: Contact Us -->
-        <div class="col-span-1 sm:col-span-2 lg:col-span-2">
-          <h4 class="text-xs sm:text-sm font-bold text-white mb-4">Contact Us</h4>
-          <ul class="space-y-3 text-xs">
-            <li>
-              <a href="tel:+919818672929" class="hover:text-white transition flex items-center gap-2.5">
-                <i class="fa-solid fa-phone text-[#0084d6] text-xs"></i>
-                <span class="font-medium">+91-981-867-2929</span>
-              </a>
-            </li>
-            <li>
-              <a href="mailto:info@nxghightech.com" class="hover:text-white transition flex items-center gap-2.5">
-                <i class="fa-solid fa-envelope text-[#0084d6] text-xs"></i>
-                <span>info@nxghightech.com</span>
-              </a>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <i class="fa-solid fa-location-dot text-[#0084d6] text-xs mt-0.5"></i>
-              <span class="leading-relaxed">827, T3, Golden-I, Tech Zone IV,<br>Greater Noida West, UP, India</span>
-            </li>
-          </ul>
-        </div>
-
-      </div>
-
-      <!-- Copyright Bar -->
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 gap-2">
-        <p>© 2024 NXG Hightech (P) Ltd. All Rights Reserved.</p>
-        <div class="flex items-center gap-4">
-          <a href="contact-us.html" class="hover:text-slate-300 transition">Privacy Policy</a>
-          <span>|</span>
-          <a href="contact-us.html" class="hover:text-slate-300 transition">Terms of Service</a>
-          <span>|</span>
-          <a href="contact-us.html" class="hover:text-slate-300 transition">Support</a>
-        </div>
-      </div>
-
-    </div>
-  </footer>
-
-  <!-- Floating Back to Top Button -->
-  <button id="backToTopBtn" aria-label="Back to Top" class="fixed bottom-6 right-6 w-9 h-9 rounded-full bg-[#0084d6] hover:bg-[#0074be] text-white shadow-xl flex items-center justify-center transition-all duration-300 z-40 opacity-0 translate-y-6 pointer-events-none">
-    <i class="fa-solid fa-arrow-up text-xs"></i>
-  </button>
-
-  <!-- Talk to an Expert Modal -->
-  <div id="expertModal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4">
-    <div class="bg-white border border-slate-200 w-full max-w-lg rounded-2xl p-6 sm:p-7 shadow-2xl relative animate-scaleUp">
-      <button onclick="closeExpertModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-lg">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-
-      <div class="mb-5">
-        <span class="text-[10px] uppercase font-bold tracking-widest text-[#0084d6]">Siemens Certified Partner</span>
-        <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">Talk to a Siemens Solutions Expert</h3>
-        <p class="text-slate-500 text-xs mt-1">Get genuine Siemens DISW software licensing, implementation timelines, and technical consultation.</p>
-      </div>
-
-      <form id="expertForm" class="space-y-3.5" onsubmit="handleExpertSubmit(event)">
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-[11px] font-semibold text-slate-700 mb-1">Full Name *</label>
-            <input type="text" required placeholder="John Doe" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-[#0084d6]">
-          </div>
-          <div>
-            <label class="block text-[11px] font-semibold text-slate-700 mb-1">Work Email *</label>
-            <input type="email" required placeholder="name@company.com" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-[#0084d6]">
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-[11px] font-semibold text-slate-700 mb-1">Phone Number *</label>
-            <input type="tel" required placeholder="+91 95400 94200" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-[#0084d6]">
-          </div>
-          <div>
-            <label class="block text-[11px] font-semibold text-slate-700 mb-1">Company / Location</label>
-            <input type="text" placeholder="e.g. Noida / Gurgaon / Delhi" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-[#0084d6]">
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-[11px] font-semibold text-slate-700 mb-1">Solution of Interest</label>
-          <select class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-[#0084d6]">
-            <option value="NX CAD">Siemens NX CAD (Product Design / Mold Wizard)</option>
-            <option value="NX CAM">Siemens NX CAM &amp; Post-Processor Development</option>
-            <option value="Teamcenter">Teamcenter PLM Implementation</option>
-            <option value="Simcenter">Simcenter STAR-CCM+ / FloTHERM XT</option>
-            <option value="Solid Edge">Solid Edge 3D CAD</option>
-            <option value="Data Migration">Legacy CAD Data Migration</option>
-          </select>
-        </div>
-
-        <div>
-          <label class="block text-[11px] font-semibold text-slate-700 mb-1">Requirement / Notes</label>
-          <textarea rows="2" placeholder="Tell us about your team size, CAD migration goals, or software licenses..." class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-[#0084d6]"></textarea>
-        </div>
-
-        <button type="submit" class="w-full bg-[#0084d6] hover:bg-[#0074be] text-white font-bold py-2.5 rounded-lg shadow transition text-xs">
-          Schedule Free Consultation →
-        </button>
-      </form>
-      
-      <div id="expertSuccess" class="hidden text-center py-6">
-        <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-2 text-xl">
-          <i class="fa-solid fa-check"></i>
-        </div>
-        <h4 class="text-base font-bold text-slate-900">Thank You!</h4>
-        <p class="text-slate-500 text-xs mt-1">Our Siemens Certified Specialist will contact you shortly.</p>
-      </div>
-    </div>
-  </div>
-
+  <div id="site-footer"></div>
+  <script>NxgLayout.renderFooter();</script>
   <script src="script.js"></script>
-  <script>
-    function handleRegistrationSubmit(e) {
-      e.preventDefault();
-      const form = document.getElementById('eventRegistrationForm');
-      const success = document.getElementById('registrationSuccess');
-      const name = form.elements['name'].value;
-      const track = form.elements['eventTrack'].value;
-
-      document.getElementById('confirmedDelegateName').textContent = name;
-      document.getElementById('confirmedEventName').textContent = track;
-
-      form.classList.add('hidden');
-      success.classList.remove('hidden');
-      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-  </script>
 </body>
+
 </html>
